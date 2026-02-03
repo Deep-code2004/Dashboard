@@ -1,0 +1,7 @@
+{
+  "name": "ASCENDRA - IEEE Member Dashboard",
+  "description": "A professional assessment and development dashboard for IEEE members to track growth, contributions, and academic progress with AI-driven insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
